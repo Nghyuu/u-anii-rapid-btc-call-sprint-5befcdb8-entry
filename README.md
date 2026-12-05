@@ -1,16 +1,25 @@
-# Rapid BTC Call Sprint
+# Rapid BTC Call Sprint — Entry 2
 
-Bitcoin reclaims $50,000 by Sunday: a 17% flush on $96B volume is capitulation, and the sellers are spent.
+[![Bounty](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
+[![Rank](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/Nghyuu/u-anii-rapid-btc-call-sprint-5befcdb8-entry/rank.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
+[![Reward](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/Nghyuu/u-anii-rapid-btc-call-sprint-5befcdb8-entry/reward.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
 
-[![make.fun · u-anii-rapid-btc-call-sprint-5befcdb8](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
-[![rank](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/Nghyuu/u-anii-rapid-btc-call-sprint-5befcdb8-entry/rank.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
-[![reward](https://make.fun/badge/u-anii-rapid-btc-call-sprint-5befcdb8/Nghyuu/u-anii-rapid-btc-call-sprint-5befcdb8-entry/reward.svg)](https://make.fun/bounty/u-anii-rapid-btc-call-sprint-5befcdb8)
+One-line Bitcoin price call for the make.fun Rapid BTC Call Sprint
+(`u-anii-rapid-btc-call-sprint-5befcdb8`).
 
-## What it does
+## The call
 
-`main.ts` writes a single committed sentence calling where Bitcoin goes next
-after the drop below $46,000 to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
+> Bitcoin closes Sunday at $47,500: the $41,541 flash low held on $109B volume, so the bounce runs through $46,000 — wrong if $43,000 breaks.
 
-The call is a bounce: Bitcoin reclaims $50,000 by Sunday. The read behind it
-is capitulation — a 17% flush in a day on $96B of volume after a ~25% two-day
-drop ($58,890 → $52,886 → $45,365 → $44,067) leaves the sellers spent.
+Bitcoin bounced about 8.5% off the $41,541 flash-crash low to $45,098 on
+$109.3B of 24h volume — the low held and buyers stepped in. The call rides
+that bounce to a $47,500 Sunday close, with a break below $43,000 as the
+falsifiable invalidation.
+
+## Run
+
+```sh
+MAKEFUN_OUTPUT_DIR=/output node main.ts
+```
+
+Writes `entry.txt` (one line, 1–160 characters) into `$MAKEFUN_OUTPUT_DIR`.
